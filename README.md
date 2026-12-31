@@ -56,16 +56,21 @@ The dashboard includes:
 - Actual vs Predicted conversion comparison (model performance)
 
 ## 📁 Repository Structure
-├── digital_marketing_campaign_dataset.csv # Original dataset
-├── model_predictions.csv # Test set with model predictions
-├── marketing_project.db # SQLite database
-├── conversion_model.pkl # Saved trained model
-├── Untitled.ipynb # Full Python analysis & ML notebook
+
+```
+├── digital_marketing_campaign_dataset.csv  # Original dataset
+├── model_predictions.csv                   # Test set with model predictions
+├── marketing_project.db                    # SQLite database
+├── conversion_model.pkl                    # Saved trained model
+├── conversion_prediction.ipynb             # Python analysis & ML notebook
+├── dashboards.pbix                         # Power BI dashboard
 └── README.md
+```
+
 ## 💡 Business Recommendations
 
 - Invest more in **referral marketing**, which showed the highest conversion rate among all channels
-- Focus on improving **website engagement (Time on Site)** and **email marketing**, as these were the strongest predictors of conversion — even more than ad spend
+- Focus on **website engagement (Time on Site)** and **email engagement**, which were among the strongest predictors of conversion, along with Ad Spend
 - Use the model to identify at-risk (non-converting) customers early and target them with personalized campaigns
 
 ## 👤 Author
